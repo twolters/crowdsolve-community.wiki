@@ -15,8 +15,9 @@ Get people into CrowdSolve in a way that welcomes them
 3. Create the invite link
   a. Use Circle to create link
   b. Build work flow automations and make sure the right tags are assigned and the right space privileges given and that their landing page when they login is set appropriately (typically Founder's Lounge)
-4. Build a Welcome flow associated with the tag that was added
-  a. Welcome email with instructions on what to do next.  Typically (introduce yourself in the Founder's Lounge), set up your cohort page in your cohort space, sign up for events x, y, z
+
 
 
 # Next Interaction 
+1. Build a Welcome flow associated with the tag that was added
+  a. Welcome email with instructions on what to do next.  Typically (introduce yourself in the Founder's Lounge), set up your cohort page in your cohort space, sign up for events x, y, z
