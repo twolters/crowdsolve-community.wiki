@@ -1,5 +1,3 @@
-# Name: Onboarding Flow
-
 # Goal:
 
 Ensure every new member who signs up for the CrowdSolve Community quickly understands how the platform works, introduces themselves to the community, and takes the first steps toward becoming an engaged founder and potential paid cohort member.
