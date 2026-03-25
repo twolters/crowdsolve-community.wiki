@@ -98,7 +98,7 @@ b. This ensures:
 
 a. If the lesson includes Marvin interaction:
 
-* Founder includes `@Marvin` in their comment with a request
+* Founder includes `@Marvin` in their comment with a request such as 'S2-M1'
 
 b. Marvin responds with:
 
